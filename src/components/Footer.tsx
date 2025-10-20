@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { Zap, Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
+import logo from "@/assets/logo.jpg";
 
 const Footer = () => {
   return (
@@ -8,12 +9,11 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="space-y-4">
-            <div className="flex items-center space-x-2">
-              <div className="bg-primary rounded-lg p-2">
-                <Zap className="h-5 w-5 text-primary-foreground" />
-              </div>
-              <span className="font-heading font-bold text-lg">Ibentas Integrated</span>
-            </div>
+            <img 
+              src={logo} 
+              alt="Ibentas Integrated Services Logo" 
+              className="h-10 w-auto"
+            />
             <p className="text-muted-foreground text-sm">
               Professional electrical solutions for domestic, commercial, and industrial needs.
             </p>

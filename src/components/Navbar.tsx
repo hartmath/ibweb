@@ -1,7 +1,8 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Zap } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import logo from "@/assets/logo.jpg";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -32,12 +33,11 @@ const Navbar = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <Link to="/" className="flex items-center space-x-2 group">
-            <div className="bg-primary rounded-lg p-2 group-hover:scale-110 transition-transform">
-              <Zap className="h-6 w-6 text-primary-foreground" />
-            </div>
-            <span className="font-heading font-bold text-xl text-foreground">
-              Ibentas Integrated
-            </span>
+            <img 
+              src={logo} 
+              alt="Ibentas Integrated Services Logo" 
+              className="h-12 w-auto group-hover:scale-105 transition-transform"
+            />
           </Link>
 
           {/* Desktop Navigation */}
