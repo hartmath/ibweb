@@ -62,7 +62,7 @@ const Index = () => {
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold">
-                <Link to="/contact">Request a Quote</Link>
+                <a href="https://wa.me/2348132735670?text=Hello%20Ibentas%2C%20I%27d%20like%20to%20request%20a%20quote%20for%20electrical%20services." target="_blank" rel="noopener noreferrer">Request a Quote</a>
               </Button>
               <Button asChild size="lg" variant="outline" className="bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white hover:text-foreground">
                 <Link to="/services">View Services</Link>
@@ -174,7 +174,7 @@ const Index = () => {
             Contact us today for a free consultation and quote
           </p>
           <Button asChild size="lg" variant="secondary">
-            <Link to="/contact">Get a Quote</Link>
+            <a href="https://wa.me/2348132735670?text=Hello%20Ibentas%2C%20I%27d%20like%20to%20request%20a%20quote%20for%20electrical%20services." target="_blank" rel="noopener noreferrer">Get a Quote</a>
           </Button>
         </div>
       </section>
